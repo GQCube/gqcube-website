@@ -3,356 +3,94 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index, follow">
-  <meta name="author" content="GQCube">
-
-  <title>GQCube | Software-First Automation Products</title>
-  <meta
-    name="description"
-    content="GQCube builds software-first automation products that reduce manual work, connect tools, streamline processes, and create systems for better outcomes."
-  >
-
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#151019">
+  <title>GQCube | Products for everyday life</title>
+  <meta name="description" content="GQCube develops, owns, and grows products that solve real problems and improve everyday life. Meet our first product, Cube Streaks.">
   <link rel="canonical" href="https://gqcube.com/">
-
-  <meta property="og:site_name" content="GQCube">
-  <meta property="og:title" content="GQCube | Software-First Automation Products">
-  <meta
-    property="og:description"
-    content="Software-first automation products that reduce manual work, connect tools, automate processes, and create systems for better outcomes."
-  >
+  <link rel="icon" type="image/png" href="/assets/gqcube-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GQCube">
+  <meta property="og:title" content="GQCube | Products for everyday life">
+  <meta property="og:description" content="A product development company. Starting with software, building for everyday life.">
   <meta property="og:url" content="https://gqcube.com/">
-  <meta property="og:image" content="https://gqcube.com/images/homepage/hero.webp">
-
+  <meta property="og:image" content="https://gqcube.com/assets/gqcube-hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GQCube | Software-First Automation Products">
-  <meta
-    name="twitter:description"
-    content="Software-first automation products that reduce manual work, connect tools, and automate processes."
-  >
-  <meta name="twitter:image" content="https://gqcube.com/images/homepage/hero.webp">
-
-  <link rel="icon" href="images/logo/favicon.webp" type="image/webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-  >
-  <link
-    rel="preload"
-    href="images/homepage/hero.webp"
-    as="image"
-    type="image/webp"
-    fetchpriority="high"
-  >
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <link rel="preload" href="/assets/fonts/righteous.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header" data-site-header>
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="/" aria-label="GQCube homepage" data-header-logo>
-        <img src="images/logo/favicon.webp" alt="" width="48" height="48">
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand-link" href="/" aria-label="GQCube home">
+        <img src="/assets/gqcube-wordmark.webp" width="470" height="98" alt="">
       </a>
-
-      <nav class="site-header__nav" aria-label="Primary navigation">
-        <ul class="site-header__nav-list">
-          <li><a class="site-header__nav-link" href="/" aria-current="page">Home</a></li>
-          <li><a class="site-header__nav-link" href="#about">About</a></li>
-          <li><a class="site-header__nav-link" href="/products/">Products</a></li>
-          <li><a class="site-header__nav-link" href="#contact">Contact</a></li>
-        </ul>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about">Our approach</a>
+        <a class="nav-product" href="#products">Cube Streaks</a>
       </nav>
-
-      <a class="site-header__cta site-header__cta--desktop" href="#contact">Get in Touch</a>
-
-      <button
-        class="site-header__menu-toggle"
-        type="button"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="mobile-menu"
-        data-menu-toggle
-      >
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
-    </div>
-
-    <div class="site-header__mobile-menu" id="mobile-menu" data-mobile-menu hidden>
-      <nav aria-label="Mobile navigation">
-        <ul class="site-header__mobile-nav-list">
-          <li><a class="site-header__nav-link" href="/" aria-current="page">Home</a></li>
-          <li><a class="site-header__nav-link" href="#about">About</a></li>
-          <li><a class="site-header__nav-link" href="/products/">Products</a></li>
-          <li><a class="site-header__nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <a class="site-header__cta site-header__cta--mobile" href="#contact">Get in Touch</a>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="home-hero" aria-labelledby="home-hero-title">
-      <div class="home-hero__inner">
-        <div class="home-hero__content">
-          <h1 class="home-hero__title" id="home-hero-title" aria-label="GQCube">
-            <span aria-hidden="true">
-              <span class="home-hero__letter home-hero__letter--g">G</span><span class="home-hero__letter home-hero__letter--q">Q</span><span class="home-hero__letter home-hero__letter--c">C</span>ube
-            </span>
-          </h1>
-          <p class="home-hero__subtext">Software-first automation systems for better outcomes.</p>
-        </div>
+  <main id="main" tabindex="-1">
+    <section class="shell hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Product development company</p>
+        <h1 id="home-title">Products for <em>everyday life.</em></h1>
+        <p class="hero-intro">GQCube develops, owns, and grows products that solve real problems and improve people’s lives. We’re starting with software, with room to build across other industries.</p>
+        <a class="button button-primary" href="#products">Meet our first product <span class="arrow arrow-down" aria-hidden="true"></span></a>
+      </div>
+      <div class="hero-art">
+        <img src="/assets/gqcube-hero.jpg" width="1200" height="900" alt="" fetchpriority="high">
       </div>
     </section>
 
-    <section class="what-we-build" aria-label="What We Build">
-      <div class="what-we-build__inner" data-reveal>
-        <div class="what-we-build__grid">
-          <article class="what-we-build__item">
-            <svg
-              class="what-we-build__icon"
-              viewBox="0 0 48 48"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <rect x="3" y="19" width="10" height="10" rx="2"></rect>
-              <rect x="19" y="19" width="10" height="10" rx="2"></rect>
-              <rect x="35" y="19" width="10" height="10" rx="2"></rect>
-              <path d="M13 24h6M29 24h6"></path>
-              <path d="m25 6-6 9h6l-3 8 8-11h-6l4-6"></path>
-            </svg>
-
-            <div>
-              <h2 class="what-we-build__name">Automate Workflows</h2>
-              <p class="what-we-build__description">
-                Products that reduce repeated manual work and keep processes moving.
-              </p>
-            </div>
-          </article>
-
-          <article class="what-we-build__item">
-            <svg
-              class="what-we-build__icon"
-              viewBox="0 0 48 48"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <rect x="3" y="8" width="17" height="24" rx="3"></rect>
-              <rect x="28" y="16" width="17" height="24" rx="3"></rect>
-              <path d="M3 14h17M28 22h17"></path>
-              <path d="M20 25h3a5 5 0 0 1 5 5"></path>
-              <path d="M23 22v6M26 22v6"></path>
-            </svg>
-
-            <div>
-              <h2 class="what-we-build__name">Connect Tools</h2>
-              <p class="what-we-build__description">
-                Products that link apps, data, and systems into smoother workflows.
-              </p>
-            </div>
-          </article>
-
-          <article class="what-we-build__item">
-            <svg
-              class="what-we-build__icon"
-              viewBox="0 0 48 48"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <rect x="4" y="8" width="40" height="32" rx="4"></rect>
-              <path d="M10 32a14 14 0 0 1 20-12"></path>
-              <path d="M10 25a9 9 0 0 1 13-8"></path>
-              <circle cx="15" cy="30" r="2"></circle>
-              <path d="m35 14 1.5 3.5L40 19l-3.5 1.5L35 24l-1.5-3.5L30 19l3.5-1.5L35 14Z"></path>
-            </svg>
-
-            <div>
-              <h2 class="what-we-build__name">Improve Decisions</h2>
-              <p class="what-we-build__description">
-                Products that organize information and surface what deserves attention.
-              </p>
-            </div>
-          </article>
+    <section class="shell product-section" id="products" aria-labelledby="product-title">
+      <div class="product-panel">
+        <div class="product-copy">
+          <p class="eyebrow"><span></span>Our first product</p>
+          <h2 id="product-title">Cube Streaks</h2>
+          <p>Small actions get easier when you have a way to follow through. Cube Streaks is an app for building positive habits, overcoming unwanted ones, and staying consistent with everyday activities.</p>
+          <p>Structured, guided experiences help turn intentions into action and make progress you can build on.</p>
+          <a class="button button-secondary" href="/cube-streaks/">Explore Cube Streaks <span class="arrow" aria-hidden="true"></span></a>
         </div>
-      </div>
-    </section>
-
-    <section class="products-preview" aria-label="Products Preview">
-      <div class="products-preview__grid">
-        <div class="products-preview__panel">
-          <p class="products-preview__phrase products-preview__phrase--products">Products</p>
-        </div>
-
-        <div class="products-preview__panel">
-          <p class="products-preview__phrase products-preview__phrase--coming">Coming</p>
-        </div>
-
-        <div class="products-preview__panel">
-          <p class="products-preview__phrase products-preview__phrase--soon">Soon</p>
-        </div>
-
-        <div class="products-preview__panel">
-          <a class="products-preview__link" href="/products/">
-            <span class="products-preview__link-word products-preview__link-word--view">View</span>
-            <span class="products-preview__link-word products-preview__link-word--all">All</span>
-            <span class="products-preview__link-word products-preview__link-word--products">Products</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="home-split home-about" id="about" aria-labelledby="home-about-title">
-      <div class="home-split__content">
-        <h2 class="home-split__title" id="home-about-title" data-reveal>About Us</h2>
-
-        <p class="home-about__description" data-reveal>
-          GQCube is a software-first automation company building products that help people and businesses operate with less manual effort. Our focus is creating systems that connect tools, automate repeated processes, organize information, and make useful actions happen more smoothly. As technology evolves, GQCube continues building automation products for life, work, and business operations with one goal: better systems for better outcomes.
-        </p>
-      </div>
-
-      <div class="home-split__media">
-        <img
-          class="home-split__image"
-          src="images/homepage/about.webp"
-          alt="Modern workspace with a laptop and connected geometric automation elements"
-          width="1200"
-          height="1200"
-          loading="lazy"
-          decoding="async"
-        >
-      </div>
-    </section>
-
-    <section class="home-split home-contact" id="contact" aria-labelledby="home-contact-title">
-      <div class="home-split__media">
-        <img
-          class="home-split__image"
-          src="images/homepage/contact.webp"
-          alt="Connected geometric systems representing automated communication and workflows"
-          width="1200"
-          height="1200"
-          loading="lazy"
-          decoding="async"
-        >
-      </div>
-
-      <div class="home-split__content">
-        <h2 class="home-split__title" id="home-contact-title" data-reveal>Contact Us</h2>
-
-        <form class="contact-form" aria-labelledby="home-contact-title" data-reveal>
-          <div class="contact-form__row">
-            <div class="contact-form__field">
-              <label for="contact-name">Name</label>
-              <input
-                id="contact-name"
-                name="name"
-                type="text"
-                placeholder="Enter your full name"
-                autocomplete="name"
-                required
-              >
-            </div>
-
-            <div class="contact-form__field">
-              <label for="contact-email">Email</label>
-              <input
-                id="contact-email"
-                name="email"
-                type="email"
-                placeholder="Enter your email address"
-                autocomplete="email"
-                required
-              >
-            </div>
+        <div class="product-art" aria-hidden="true">
+          <div class="product-disc">
+            <img src="/assets/cube-streaks-symbol.webp" width="492" height="560" alt="" loading="lazy">
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="contact-form__field">
-            <label for="contact-type">Type</label>
-            <select id="contact-type" name="type" required>
-              <option value="" selected disabled>Select message type</option>
-              <option value="general-inquiry">General Inquiry</option>
-              <option value="product-interest">Product Interest</option>
-              <option value="automation-idea">Automation Idea</option>
-              <option value="business-opportunity">Business Opportunity</option>
-              <option value="support">Support</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div class="contact-form__field">
-            <label for="contact-message">Message</label>
-            <textarea
-              id="contact-message"
-              name="message"
-              placeholder="Tell us how can we help"
-              rows="5"
-              required
-            ></textarea>
-          </div>
-
-          <button class="contact-form__submit" type="submit">Submit</button>
-        </form>
-
-        <p class="home-contact__email" data-reveal>
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect>
-            <path d="m4 7 8 6 8-6"></path>
-          </svg>
-          <span>Email:</span>
-          <a href="mailto:hello@gqcube.com">hello@gqcube.com</a>
-        </p>
+    <section class="shell approach" id="about" aria-labelledby="approach-title">
+      <div class="approach-intro">
+        <h2 id="approach-title">How we build</h2>
+        <p>We stay involved from the first idea through the life of a product. That gives us time to learn what works and improve it.</p>
+      </div>
+      <div class="approach-steps">
+        <details name="approach" open>
+          <summary><span class="step-dot build"></span>Build around a real problem<span class="disclosure-icon" aria-hidden="true"></span></summary>
+          <p>We start with something people want to do or a problem they run into, then design a product that makes the next step easier.</p>
+        </details>
+        <details name="approach">
+          <summary><span class="step-dot improve"></span>Improve through use<span class="disclosure-icon" aria-hidden="true"></span></summary>
+          <p>We learn from how people use the product, smooth out the parts that get in their way, and strengthen what already helps.</p>
+        </details>
+        <details name="approach">
+          <summary><span class="step-dot grow"></span>Grow what works<span class="disclosure-icon" aria-hidden="true"></span></summary>
+          <p>We own the products we build and keep developing them over time so they can serve people better and reach more of them.</p>
+        </details>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div class="site-footer__main">
-        <div class="site-footer__brand">
-          <div class="site-footer__logo-wrap" data-footer-logo>
-            <img
-              class="site-footer__logo"
-              src="images/logo/favicon.webp"
-              alt="GQCube logo"
-              width="96"
-              height="96"
-              loading="lazy"
-              decoding="async"
-            >
-          </div>
-          <p class="site-footer__company">GQCube</p>
-        </div>
-
-        <nav class="site-footer__links" aria-labelledby="footer-links-title">
-          <h2 class="site-footer__heading" id="footer-links-title">Quick Links</h2>
-          <ul>
-            <li><a href="/products/">Products</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
-        </nav>
-
-        <section class="site-footer__email" aria-labelledby="footer-email-title">
-          <h2 class="site-footer__heading site-footer__email-heading" id="footer-email-title">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect>
-              <path d="m4 7 8 6 8-6"></path>
-            </svg>
-            <span>Email Us</span>
-          </h2>
-          <a href="mailto:hello@gqcube.com">hello@gqcube.com</a>
-        </section>
-      </div>
-
-      <div class="site-footer__bottom">
-        <p>© 2026 GQCube. All Rights Reserved.</p>
-      </div>
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-layout">
+      <a class="brand-link" href="#top" aria-label="GQCube, back to top">
+        <img src="/assets/gqcube-wordmark.webp" width="470" height="98" alt="" loading="lazy">
+      </a>
+      <a href="mailto:hello@gqcube.com">hello@gqcube.com</a>
     </div>
   </footer>
 </body>

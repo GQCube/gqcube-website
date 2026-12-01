@@ -1,40 +1,21 @@
-# GQCube Website
+# GQCube website
 
-Official website for GQCube, a software-first automation company building products that reduce manual work, connect tools, automate processes, and create better outcomes.
-
-## Live Website
-
-[https://gqcube.com](https://gqcube.com)
-
-## Built With
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
+The public website for GQCube, a company that creates, develops, owns, improves, and grows products that solve real problems. The first product is Cube Streaks.
 
 ## Pages
 
-- Homepage
-- Products — Coming Soon
+- `/` introduces GQCube and features Cube Streaks.
+- `/cube-streaks/` is the public Coming Soon page. It uses two independent gradients and respects the visitor’s reduced-motion preference.
+- Hostinger reads `.htaccess` to redirect the legacy `/products/` address to `/cube-streaks/`.
 
-## Features
+## Preview and review
 
-- Responsive design
-- Accessible navigation
-- Mobile menu
-- Optimized WebP images
-- SEO and social-sharing metadata
-- Reduced-motion support
-- Interactive animations
+The site uses static HTML and CSS with local assets and fonts. A build step is unnecessary. Serve the repository root over HTTP, for example with `python -m http.server 8080`, and open `http://localhost:8080/`. Use Apache or LiteSpeed to test the actual redirect rule. A simple local file server can preview the two content pages.
 
-## Project Structure
+Before merging, open each page directly at desktop and phone widths. Check the homepage links, the approach disclosures, keyboard focus, both teaser gradients, and reduced-motion mode. Keep the teaser text at **Coming Soon!** until the product launch content is ready. Font licenses are in `assets/fonts/`.
 
-```text
-├── css/
-│   └── style.css
-├── images/
-├── js/
-│   └── script.js
-├── products/
-│   └── index.html
-└── index.html
+## Publishing
+
+Review changes in a pull request before merging to `main`. The existing Hostinger website for `gqcube.com` should deploy automatically from that branch. Check the Git deployment result in hPanel after a merge and compare the public homepage and product page against the merged revision. Also verify the legacy redirect over HTTPS.
+
+To roll back a published website change, revert its commit through a pull request to `main`, then verify the Git deployment and live pages. Use the site backup in hPanel if the first release changes hosting files that were outside the Git repository.

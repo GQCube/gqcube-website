@@ -1,0 +1,3 @@
+# Keep the former products URL working on the public site.
+RewriteEngine On
+RewriteRule ^products(?:/index[.]html|/)?$ /cube-streaks/ [R=301,L]
