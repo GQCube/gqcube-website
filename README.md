@@ -16,6 +16,8 @@ Before merging, open each page directly at desktop and phone widths. Check the h
 
 ## Publishing
 
-Review changes in a pull request before merging to `main`. The existing Hostinger website for `gqcube.com` should deploy automatically from that branch. Check the Git deployment result in hPanel after a merge and compare the public homepage and product page against the merged revision. Also verify the legacy redirect over HTTPS.
+Review changes in a pull request before merging to `main`. Hostinger automatically deploys `GQCube/gqcube-website` from `main` to `public_html` for `gqcube.com`.
+
+After merging, open **Websites → gqcube.com → Deployments** in hPanel. Confirm the latest deployment completed and its commit matches the merge. Verify `https://gqcube.com/`, `https://www.gqcube.com/`, `https://gqcube.com/cube-streaks/`, and the permanent redirect from `https://gqcube.com/products/`.
 
 To roll back a published website change, revert its commit through a pull request to `main`, then verify the Git deployment and live pages. Use the site backup in hPanel if the first release changes hosting files that were outside the Git repository.
