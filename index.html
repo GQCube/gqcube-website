@@ -18,6 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/righteous.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/home.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -35,40 +36,44 @@
 
   <main id="main" tabindex="-1">
     <section class="shell hero" aria-labelledby="home-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span>Product development company</p>
-        <h1 id="home-title">Products for <em>everyday life.</em></h1>
-        <p class="hero-intro">GQCube develops, owns, and grows products that solve real problems and improve people’s lives. We’re starting with software, with room to build across other industries.</p>
-        <a class="button button-primary" href="#products">Meet our first product <span class="arrow arrow-down" aria-hidden="true"></span></a>
-      </div>
+      <h1 id="home-title">Products that <em>make life better.</em></h1>
       <div class="hero-art">
         <img src="/assets/gqcube-hero.jpg" width="1200" height="900" alt="" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
+        <p class="hero-intro">GQCube creates, owns and grows products that solve real problems and deliver lasting value. We’re beginning with software, driven by the possibilities of what we can build next.</p>
+        <a class="button button-primary" href="#products">Explore our first product <span class="arrow arrow-down" aria-hidden="true"></span></a>
       </div>
     </section>
 
     <section class="shell product-section" id="products" aria-labelledby="product-title">
-      <div class="product-panel">
-        <div class="product-copy">
+      <div class="product-panel" data-reveal>
+        <div class="product-heading">
           <p class="eyebrow"><span></span>Our first product</p>
           <h2 id="product-title">Cube Streaks</h2>
+        </div>
+        <div class="product-art">
+          <div class="product-disc" aria-hidden="true">
+            <div class="product-mark">
+              <img src="/assets/cube-streaks-symbol.webp" width="492" height="560" alt="" loading="lazy">
+            </div>
+          </div>
+          <button class="motion-toggle" type="button" hidden>Pause motion</button>
+        </div>
+        <div class="product-copy">
           <p>Small actions get easier when you have a way to follow through. Cube Streaks is an app for building positive habits, overcoming unwanted ones, and staying consistent with everyday activities.</p>
           <p>Structured, guided experiences help turn intentions into action and make progress you can build on.</p>
           <a class="button button-secondary" href="/cube-streaks/">Explore Cube Streaks <span class="arrow" aria-hidden="true"></span></a>
-        </div>
-        <div class="product-art" aria-hidden="true">
-          <div class="product-disc">
-            <img src="/assets/cube-streaks-symbol.webp" width="492" height="560" alt="" loading="lazy">
-          </div>
         </div>
       </div>
     </section>
 
     <section class="shell approach" id="about" aria-labelledby="approach-title">
-      <div class="approach-intro">
+      <div class="approach-intro" data-reveal>
         <h2 id="approach-title">How we build</h2>
         <p>We stay involved from the first idea through the life of a product. That gives us time to learn what works and improve it.</p>
       </div>
-      <div class="approach-steps">
+      <div class="approach-steps" data-reveal>
         <details name="approach" open>
           <summary><span class="step-dot build"></span>Build around a real problem<span class="disclosure-icon" aria-hidden="true"></span></summary>
           <p>We start with something people want to do or a problem they run into, then design a product that makes the next step easier.</p>
@@ -86,7 +91,7 @@
   </main>
 
   <footer class="site-footer" id="contact">
-    <div class="shell footer-layout">
+    <div class="shell footer-layout" data-reveal>
       <a class="brand-link" href="#top" aria-label="GQCube, back to top">
         <img src="/assets/gqcube-wordmark.webp" width="470" height="98" alt="" loading="lazy">
       </a>
